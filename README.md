@@ -2,6 +2,20 @@
 
 原站 `otoko-slot` 的 **方案一：职场题材替换版**，彻底 SFW 化，可公开发布。
 
+**在线地址**：https://johnnyw081.github.io/otoko-slot-career/
+
+## 部署
+
+GitHub Pages，无构建步骤。推 `main` 就自动发布（约 1 分钟生效）。
+
+```bash
+python tools/bump_ver.py <新版本>   # 改了 JS/CSS/素材必须先跑，否则浏览器缓存旧文件
+git add -A && git commit -m "说明" && git push
+```
+
+`.nojekyll` 必留：关掉 Jekyll 预处理，否则下划线开头的文件会被忽略。
+`ogp.jpg` 由 `tools/draw_ogp.py` 生成，改标题后要重跑。
+
 ## 启动
 
 双击 `serve.bat` → 自动打开 http://127.0.0.1:8773/
