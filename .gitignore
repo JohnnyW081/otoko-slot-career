@@ -1,0 +1,16 @@
+# 抓图缓存 / 中间产物（可重新生成，不必进仓库）
+tools/pool.json
+tools/pool.log
+tools/dl.log
+tools/dead.json
+__pycache__/
+*.pyc
+
+# 临时调试文件
+_*.png
+_*.mp4
+_bak_*/
+
+# 系统
+Thumbs.db
+.DS_Store

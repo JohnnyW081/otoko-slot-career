@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0a0309">
+<title>职场人生老虎机｜最年轻高管的几率 0.4%</title>
+<meta name="description" content="转动 15 次，决定你 30 岁时能走到哪一步。最年轻高管 0.4%，平凡日子 16%。职场人生仿真游戏。">
+<meta property="og:title" content="职场人生老虎机">
+<meta property="og:description" content="最年轻高管 0.4%，平凡日子 16%。转动 15 次，决定你的职场人生。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://johnnyw081.github.io/otoko-slot-career/">
+<meta property="og:site_name" content="职场人生老虎机">
+<meta property="og:image" content="https://johnnyw081.github.io/otoko-slot-career/ogp.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:title" content="职场人生老虎机">
+<meta name="twitter:description" content="最年轻高管 0.4%，平凡日子 16%。转动 15 次，决定你的职场人生。">
+<meta name="twitter:image" content="https://johnnyw081.github.io/otoko-slot-career/ogp.jpg">
+<link rel="canonical" href="https://johnnyw081.github.io/otoko-slot-career/">
+
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="ui/appicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Dela+Gothic+One&family=Noto+Sans+JP:wght@500;700;900&family=Oswald:wght@600;700&family=Shippori+Mincho+B1:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=zhcn15"><link rel="stylesheet" href="polish.css?v=zhcn15">
+</head>
+<body>
+<div class="stage"><main class="phone" id="phone">
+  <div class="bg" id="bg" aria-hidden="true"></div><div class="bg-rush" aria-hidden="true"></div><div class="bg-star" aria-hidden="true"></div><div class="rays" aria-hidden="true"></div>
+
+  <section class="scr scr-gate" id="scrGate">
+    <div class="gate-box"><b>18</b><p>このゲームは<br>架空の職場人生シミュレーションです</p>
+      <button class="btn-main" id="gateYes">はじめる</button><a class="btn-sub" href="https://www.google.com/">やめる</a></div>
+  </section>
+
+  <section class="scr scr-title" id="scrTitle">
+    <img class="tt-logo" src="ui/logo.webp" alt="男の人生スロット">
+    <p class="tt-sub">15回まわして、あなたの30歳を決める。<br><b>最年少役員 0.4%</b>　<i>平凡な日々 16%</i></p>
+    <form class="tt-form" id="ttForm" autocomplete="off">
+      <input id="ttName" type="text" maxlength="8" placeholder="名字（留空就随机）" enterkeyhint="done">
+      <button class="btn-main" type="submit"><b>人生をはじめる</b><small id="ttLife">1回目の人生</small></button>
+    </form>
+    <div class="tt-foot"><button type="button" class="lnk" data-sheet>確率と出典</button><button type="button" class="lnk" id="albumBtn">動画の見返し</button><button type="button" class="lnk" data-snd>音 切</button></div>
+  </section>
+
+  <section class="scr scr-slot" id="scrSlot">
+    <header class="hud">
+      <div class="hud-top"><div class="year"><b id="yearMain"></b><span id="yearSub"></span></div><button class="snd" data-snd>音 切</button></div>
+      <div class="rail" id="rail"></div>
+    </header>
+    <div class="cab" id="cab"><div class="rim" aria-hidden="true"></div><div class="marquee"><span id="marquee"></span></div><div class="rushbar" id="rushbar"></div><div class="reels" id="reels"></div></div>
+    <footer class="console">
+      <div class="total"><span>キャリア指数</span><b id="totalNum">0</b><i id="totalDelta"></i></div>
+      <button class="spin" id="spinBtn" aria-label="まわす"><span>まわす</span></button>
+      <div class="trank" id="totalRank"></div>
+    </footer>
+  </section>
+
+  <section class="scr scr-fork" id="scrFork">
+    <p class="fk-age" id="fkAge"></p><h2 class="fk-q" id="fkQ"></h2>
+    <div class="fk-gf" id="fkGf" hidden><div class="gf-pic" id="gfPic"></div><div class="gf-in"><small>今の彼女</small><b id="gfName"></b><div class="gf-rank"><i>ランク</i><em id="gfRank"></em></div><ul id="gfScale"></ul></div></div>
+    <div class="fk-cards"><button class="fcard" data-side="a"></button><button class="fcard" data-side="b"></button></div>
+    <button class="btn-main" id="fkBtn" disabled><b id="fkLabel">どちらかを選ぶ</b></button>
+  </section>
+
+  <section class="scr scr-cup" id="scrCup">
+    <header class="cup-h"><p id="cupAge"></p><h2 id="cupTitle"></h2><span id="cupSub"></span><em id="cupUse"></em></header>
+    <ol class="ladder" id="ladder"></ol>
+    <div class="cup-res" id="cupRes"><small id="cupKick"></small><b id="cupLabel"></b></div>
+    <div class="cup-tiles" id="cupTiles"></div>
+    <button class="btn-main" id="cupBtn"><b>つぎへ</b></button>
+  </section>
+
+  <section class="scr scr-unlock" id="scrUnlock"><p>20歳</p><img src="ui/ic_lock.webp" alt="" id="ulLock"><img src="ui/ic_chin.webp" alt="" id="ulChin"><h2>影響力 解放</h2><b id="ulVal"></b><button class="btn-main" id="ulBtn"><b>社会人になる</b></button></section>
+
+  <section class="scr scr-end" id="scrEnd"><p class="en-k">31歳</p><div class="en-q" id="enQ">運命の相手は…</div><img id="enPic" class="en-pic" alt=""><h2 class="en-t" id="enT"></h2><p class="en-s" id="enS"></p><button class="btn-main" id="enBtn" hidden><b>つづき</b></button></section>
+
+  <section class="scr scr-h" id="scrH"><video id="hv" playsinline webkit-playsinline muted loop></video><img id="hpic" alt="" hidden><p class="h-wait" id="hWait" hidden>読みこみ中…</p><button class="h-tap" id="hTap" hidden>タップで音を出す</button><div class="h-top"><span id="hName"></span><button class="snd" data-snd>音 切</button></div><p class="h-say" id="hSay"></p><button class="btn-main" id="hBtn"><b id="hLabel">つぎへ</b></button></section>
+
+  <section class="scr scr-res" id="scrRes"><div class="res-scroll">
+    <div class="card" id="card" data-tier="n"><div class="card-bg"><div class="card-art" id="cArt"></div><div class="card-shade"></div></div><img class="card-frame" id="cFrame" alt="">
+      <div class="card-in"><div class="c-top"><img src="ui/logo.webp" alt=""><span id="cLife"></span></div>
+        <div class="c-mid"><p class="c-name" id="cName"></p><h2 class="c-title" id="cTitle"></h2><p class="c-end" id="cEnd"></p><p class="c-pct" id="cPct"></p></div>
+        <div class="c-score"><div><span>キャリア指数</span><b id="cTotal"></b></div><div><span>同い年の男 66万人中</span><b id="cRank"></b></div></div>
+        <ul class="c-abil" id="cAbil"></ul>
+        <div class="c-foot"><span>素質</span><i class="pips" id="cPips"></i><em id="cFoot"></em></div></div></div>
+    <p class="after" id="after"></p>
+    <div class="res-btns"><button class="btn" id="shareBtn">Xでシェア</button><button class="btn" id="saveBtn">画像を保存</button></div>
+    <button class="btn-main" id="againBtn"><b>もう1回</b><small id="againSub"></small></button>
+    <div class="tt-foot"><button type="button" class="lnk" data-sheet>確率と出典</button><button type="button" class="lnk" id="albumBtn2">動画の見返し</button></div>
+  </div></section>
+
+  <section class="scr scr-album" id="scrAlbum"><header><h2>動画の見返し</h2><button class="lnk" id="albumClose">閉じる</button></header><div class="al-grid" id="alGrid"></div></section>
+
+  <canvas class="fx" id="fx"></canvas>
+  <div class="ov"><div class="ov-dim" id="ovDim"></div><div class="ov-aura" id="ovAura"></div><div class="ov-burst" id="ovBurst"><i></i><i></i></div><div class="ov-streak" id="ovStreak"></div><div class="ov-flash" id="ovFlash"></div><div class="ov-gate" id="ovGate"><i></i></div><div class="ov-num" id="ovNum"><div><u></u><s></s></div></div><div class="ov-edge" id="ovEdge"></div>
+    <div class="ov-cut" id="ovCut"><i></i><div class="cut-img" id="cutImg"></div><p id="cutText"></p></div>
+    <div class="ov-fz" id="ovFz"><div class="fz-stage"></div><div class="fz-cur l"><i></i></div><div class="fz-cur r"><i></i></div><div class="fz-spot"></div><div class="fz-dot"></div><p class="fz-cap" id="fzCap"></p><div class="fz-white"></div></div><div class="ov-word" id="ovWord"><div class="wi" id="ovWordWi"><img id="ovWordImg" alt=""><div class="sh" id="ovWordSh"></div></div><b id="ovWordText"></b><small id="ovWordSub"></small></div>
+    <div class="ov-black" id="ovBlack"></div><div class="ov-crt" id="ovCrt"><i></i></div></div>
+  <div class="toast" id="toast"></div>
+  <div class="sheet" id="sheet" hidden><div class="sheet-in"><header><h2>確率と出典</h2><button class="lnk" id="sheetClose">閉じる</button></header><div id="sheetBody"></div></div></div>
+</main></div>
+<script src="tables.js?v=zhcn15"></script><script src="cups.js?v=zhcn15"></script><script src="engine.js?v=zhcn15"></script><script src="data.js?v=zhcn15"></script><script src="lang.js?v=zhcn15"></script><script src="i18n.js?v=zhcn15"></script><script src="fx.js?v=zhcn15"></script><script src="sound.js?v=zhcn15"></script><script src="main.js?v=zhcn15"></script>
+</body></html>
